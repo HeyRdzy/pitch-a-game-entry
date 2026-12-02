@@ -6,14 +6,16 @@
 
 Entry for [Pitch a Game in One Line](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57) on make.fun.
 
-`main.ts` writes one line (109 characters) to `/output/entry.txt`:
+`main.ts` writes one line (127 characters) to `/output/entry.txt`:
 
-> PATCH NOTES: you are the patch notes, nerfing the hero mid-fight while he reads you, until he nerfs you back.
+> PATCH NOTES v1.0.4: you are the patch notes, nerfing the hero 40% mid-fight while he reads you, until he reverts you to v1.0.3.
 
 The pitch follows the winning formula: a specific artifact (the game's patch
-notes) + one original twist (you *are* the patch notes) + a concrete moment of
-play (nerfing the hero mid-fight while he reads you) + a reversal at the end
-(he nerfs you back). No hype words, no filler — every word earns its place.
+notes, versioned v1.0.4) + one original twist (you *are* the patch notes) + a
+concrete moment of play (nerfing the hero 40% mid-fight while he reads you) +
+a reversal at the end (he reverts you to v1.0.3 — erasing you). Three specific
+numbers, real patch jargon (nerf, revert), no hype words, no filler — every
+word earns its place.
 
 ## Run
 
